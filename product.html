@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html> 
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jol Tinh</title>
+    <link rel="icon" type="image/x-icon" href="/final_project_Jol Tinh/assets/pink-cosmos.ico">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+    <script src="script.js" defer></script>
+</head>   
+<body> 
+    <div class="topbar">Free delivery in Phnom Penh for orders over $30 <br> 1$ delivery otherwise</div>
+    <header class="site-header">
+        <a class="logo" href="index.html">JOL<br>TINH</a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="product.html" class="active">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <div id="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-item-count"></span>
+                </div>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Search by product name or product type area -->
+    <div class="searching-area">
+        <input placeholder="Search a product..." id="search-bar" name="searchBar" type="search" oninput="search()">
+        <i class="fa-solid fa-magnifying-glass glass"></i>
+    </div>
+
+
+    <!-- Product nav section  -->
+    <section class="products">
+        <h2 class="section-title"> Products</h2>
+        <nav class="product-bar">
+            <ul>
+                <li><a href="#face">Face</a></li>
+                <li><a href="#hair">Hair</a></li>
+                <li><a href="#body">Body</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <div class="cart">
+        <h2 class="cart-title">Your Cart</h2>
+            <div class="cart-content">
+                <!-- <div class="cart-box">
+                    <img src="assets/face/weyoubf Cleansing water.webp" alt="Cleanser" width="170px" height="170px">
+                    <div class="cart-detail">
+                        <p class="cart-product-name"> Weyoung Brightening Cleansing Water</p>
+                        <p class="cart-product-type"> Cleansing Water </p>
+                        <p class="cart-price"> $18.00 </p>
+                        <div class="cart-qnty">
+                            <button id="decrement">-</button>
+                            <span class="number">1</span>
+                            <button id="increment" >+</button>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-trash cart-remove"></i>
+                </div> -->
+            </div>
+            <div class="total-and-delivery">
+                <div class="subtotal">
+                    <div class="subtotal-title">Subtotal</div>
+                    <div class="subtotal-price">$0.00</div>
+                </div>
+                <div class="delivery">
+                    <div class="delivery-title">Delivery</div>
+                    <div class="delivery-price">$0.00</div>
+                </div>
+                <div class="total">
+                    <div class="total-title">Total</div>
+                    <div class="total-price">$0.00</div>
+                </div>
+            </div>
+            <button class="btn-buy">Confirm Payment</button>
+            <i class="fa-solid fa-xmark" id="cart-close"></i>
+        </div>
+    </div>
+
+    <!-- Product cards section -->
+    <section class="shop">  
+        <h2 id="face"> Face </h2>
+        <div class="product-content"> 
+            <div id="Weyoung" class="product-card"> 
+                <img src="assets/face/weyoubf Cleansing water.webp" alt="Cleanser" width="170px" height="170px">
+                <p class="product-name"> Weyoung Brightening Cleansing Water</p>
+                <p class="product-type"> Cleansing Water </p>
+                <p class="price"> $18.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>The WeYoung Brightening Cleansing Water (400ml) is a Korean-made facial cleanser designed to remove makeup, sunscreen, and impurities while actively brightening the skin. It is marketed as a gentle yet powerful daily solution suitable for all skin types, including sensitive skin. </p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Bare" class="product-card"> 
+                <img src="assets/face/Bare Sunscreen.jpg" alt="Bare" width="170px" height="170px">
+                <p class="product-name"> Bare Sunscreen </p>
+                <p class="product-type"> Sunscreen </p>
+                <p class="price"> $20.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Bare Cica Sunscreen is a broad-spectrum sunscreen formulated to provide effective UVA and UVB protection while supporting skin barrier function. The lightweight formulation contains advanced chemical UV filters combined with soothing and restorative actives to help protect the skin from photo-induced damage, irritation, and premature aging.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+
+
+            <div id="Glow_skin1" class="product-card"> 
+                <img src="assets/face/Glow Skin - Seaweed Face Mask.webp" alt="Glow Skin" height="170" width="170">
+                <p class="product-name"> Glow Skin Seaweed Face Mask </p>
+                <p class="product-type"> Face mask </p>
+                <p class="price"> $6.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Glow Skin Seaweed Facial Mask 50g is a nourishing facial mask designed to refresh and condition the skin while improving the appearance of pores, blemishes, redness, and dullness. Its smooth mask texture provides a relaxing skincare experience and helps leave the complexion feeling cleaner, softer, smoother, and refreshed after rinsing. Ideal for skin that looks dull, congested, or feels irritated and uncomfortable.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Glow_skin2" class="product-card"> 
+                <img src="assets/face/Glow Skin - Turmeric Face Mask.webp" alt="Glow Skin" height="170" width="170">
+                <p class="product-name"> Glow Skin Turmeric Face Mask </p>
+                <p class="product-type"> Face mask </p>
+                <p class="price"> $6.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Glow Skin Turmeric Face Mask is a turmeric-based facial mask designed to support acne-prone and blemish-prone skin. It helps improve the appearance of pimples, post-acne marks, and uneven-looking skin while providing gentle skin-conditioning care. With regular use, it helps leave the complexion looking clearer, smoother, firmer, and more refreshed.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="LOTATA" class="product-card"> 
+                <img src="assets/face/LOTATA - Botanical Powder Mask.webp" alt="Glow" height="170" width="170">
+                <p class="product-name"> LOTATA - Botanical Powder Mask </p>
+                <p class="product-type"> Face mask </p>
+                <p class="price"> $5.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Reveal naturally radiant skin with LOTAYA Botanical Powder Mask, a herbal facial treatment formulated with natural botanical extracts, including turmeric and ginseng. This gentle powder mask helps brighten dull skin, soothe irritation, reduce acne, and improve overall skin texture, making it suitable for regular skincare routines.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Mary_bondol" class="product-card"> 
+                <img src="assets/face/Mary Bondol - Aelin Calming Moisturizer_(100ml).webp" alt="Mary Bondol" height="170" width="170">
+                <p class="product-name"> MARY BONDOL Aelin Calming Moisturizer  </p>
+                <p class="product-type"> Moisturizer </p>
+                <p class="price"> $28.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>10.  MARY BONDOL Aelin Calming Moisturizer 100ml is a gentle facial moisturizer designed to hydrate and soothe sensitive skin. Enriched with oat extract, squalane, and panthenol, it helps reduce dryness, calm redness, and protect the skin barrier. Its gentle formula is free from alcohol, fragrance, and dyes.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Purera_1" class="product-card"> 
+                <img src="assets/face/Purera - Cica Great Barrier Soothing Mask (10ea).webp" alt="Purera" height="170" width="170">
+                <p class="product-name"> Cica Great Barrier Soothing Mask <br> (10ea)  </p>
+                <p class="product-type"> Face Mask </p>
+                <p class="price"> $20.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>The Purera Cica Great Barrier Soothing Mask (10ea) is a targeted sheet mask treatment designed primarily to calm and repair sensitive, irritated, or acne-prone skin. It is sold in boxes containing 10 individual sheets.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Purera_2" class="product-card"> 
+                <img src="assets/face/Purera - So Rice Brightening Radiance Mask (10ea).webp" alt="Purera" height="170" width="170">
+                <p class="product-name"> So Rice Brightening Radiance Mask <br> (10ea)  </p>
+                <p class="product-type"> Face Mask </p>
+                <p class="price"> $20.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>The Purera So Rice Brightening Radiance Mask is a  sheet mask specifically designed to revitalize dull skin and even out skin tone. A standard pack contains 10 individual sheets.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Tuoori" class="product-card"> 
+                <img src="assets/face/Tuoori - Magic Vitamide Toner Pad.webp" alt="Tuoori" height="170" width="170">
+                <p class="product-name"> Tuoori - Magic Vitamide Toner Pad  </p>
+                <p class="product-type"> Toner </p>
+                <p class="price"> $26.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>TUOORI Magic Vitamide Toner Pad (SPECIAL EDITION: 80+15 PADS / 210ml) is a brightening and revitalizing toner pad designed to improve the appearance of dull, uneven, and aging-looking skin. The refreshing essence helps replenish moisture, refine skin texture, and leave the complexion looking brighter, smoother, and more radiant. Its convenient pad format makes it ideal for daily skin-conditioning and targeted care.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="USAGI" class="product-card"> 
+                <img src="assets/face/USAGI - Cleansing Water-200ml.webp" alt="USAGI" height="170" width="170">
+                <p class="product-name"> USAGI - Cleansing Water-200ml  </p>
+                <p class="product-type"> Cleansing water </p>
+                <p class="price"> $12.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>USAGI Chrysa Micellar Cleansing Water is a gentle, no-rinse cleanser that effectively removes makeup, sunscreen, excess oil, and daily impurities while helping to keep the skin hydrated and refreshed. Infused with nourishing botanical extracts and skin-loving ingredients, it helps soothe the skin, strengthen the skin barrier, and promote a brighter, healthier-looking complexion. Suitable for all skin types, including sensitive skin.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+        </div>
+        <h2 id="hair"> Hair </h2>
+        <div class="product-content">
+            <div id="Bodia_1" class="product-card"> 
+                <img src="assets/hair/Conditioner_Amla_Shikakai_400ml_1.webp" alt="Bodia" height="170" width="170">
+                <p class="product-name"> Conditioner-Amla Shikakai (400ml)  </p>
+                <p class="product-type"> Conditioner </p>
+                <p class="price"> $6.75 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Bodia shampoos and conditioners have been designed and developed with the same care and exacting standards, to meet the needs of Cambodian and world hair. Totally natural, our formulations contain no sulfates, petrochemical derivatives or any other synthetic elements. </p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Bodia_2" class="product-card"> 
+                <img src="assets/hair/Shampoo_Amla_Shikakai_-_400ml_1.webp" alt="Bodia" height="170" width="170">
+                <p class="product-name"> Shampoo-Amla Shikakai (400ml)  </p>
+                <p class="product-type"> Shampoo </p>
+                <p class="price"> $6.75 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Bodia shampoos and conditioners have been designed and developed with the same care and exacting standards, to meet the needs of Cambodian and world hair. Totally natural, our formulations contain no sulfates, petrochemical derivatives or any other synthetic elements. </p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Felix_shampoo" class="product-card"> 
+                <img src="assets/hair/Felix_Ginger-shampoo.webp" alt="Felix" height="170" width="170">
+                <p class="product-name"> Felix Ginger shampoo  </p>
+                <p class="product-type"> Shampoo </p>
+                <p class="price"> $7.50 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Felix Ginger Oil Hair Shampoo is formulated with pure ginger extract to rejuvenate and strengthen weak hair. The natural ingredients help improve scalp circulation, reduce hair loss, and add shine to your hair. Ginger Oil Hair Shampoo helps strengthen hair roots, reduce dandruff, and promote healthy hair growth using natural ginger extract.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Felix_conditoner" class="product-card"> 
+                <img src="assets/hair/Felix hair conditioner.jpg" alt="Felix" height="170" width="170">
+                <p class="product-name"> Felix Conditioner </p>
+                <p class="product-type"> Conditioner </p>
+                <p class="price"> $7.50 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Felix Conditioner is formulated with pure ginger extract to rejuvenate and strengthen weak hair. The natural ingredients help improve scalp circulation, reduce hair loss, and add shine to your hair.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Kesar" class="product-card"> 
+                <img src="assets/hair/Kesar L'amore - Biotin Collagen Shampoo 500ml.webp" alt="Kesar" height="170" width="170">
+                <p class="product-name"> Kesar L'amore - Biotin Collagen Shampoo </p>
+                <p class="product-type"> Shampoo </p>
+                <p class="price"> $23.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>The Kesar Lamore Biotin Collagen Shampoo (500ml) is a hair care product designed to strengthen, thicken, and nourish hair from root to tip. It is primarily used to address thinning hair and hair loss while improving overall scalp health. </p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Klen" class="product-card"> 
+                <img src="assets/hair/Klen Shampoo.jpg" alt="Klen" height="170" width="170">
+                <p class="product-name"> Klen Shampoo</p>
+                <p class="product-type"> Shampoo </p>
+                <p class="price"> $3.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Perfect for your beautiful but overworked, stressed, and damaged hair. Our damaged hair shampoo is a light 2in1 containing jojoba oil, which helps restore stressed and overworked hair. Use daily to strengthen your hair for smoothness and better manageability. Soak your hair with water and massage shampoo gently into it.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="SOORI_1" class="product-card"> 
+                <img src="assets/hair/SOORI - Protein Hair Spa-500ml.webp" alt="SOORI" height="170" width="170">
+                <p class="product-name"> SOORI - Protein Hair Spa (500ml) </p>
+                <p class="product-type"> Hair Spa </p>
+                <p class="price"> $13.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>SOORI Hair Spa 500ml is a deeply nourishing hair treatment designed to hydrate, repair, and smooth dry, tangled hair. Its rich yet lightweight formula helps replenish moisture, reduce frizz, and improve hair texture, leaving strands soft, silky, and easy to manage. Ideal for dry, damaged, or chemically treated hair, it provides intensive care to restore healthier-looking, smoother hair with regular use.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="SOORI_2" class="product-card"> 
+                <img src="assets/hair/SOORI - Protein Shampoo-500ml.webp" alt="SOORI" height="170" width="170">
+                <p class="product-name"> SOORI - Protein Shampoo-500ml </p>
+                <p class="product-type"> Shampoo </p>
+                <p class="price"> $13.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>SOORI Shampoo is a gentle cleansing shampoo formulated to remove dirt, excess oil, and impurities while nourishing the scalp and hair. Enriched with conditioning and scalp-care ingredients, it helps restore softness, improve shine, and promote healthier-looking hair after every wash. Its lightweight formula cleanses without stripping away essential moisture, leaving hair feeling clean, smooth, and refreshed. Suitable for all hair types and ideal for daily use.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            
+            <div id="Kenz_shampoo" class="product-card"> 
+                <img src="assets/hair/Kenz Shampoo.avif" alt="Kenz" height="170" width="170">
+                <p class="product-name"> Kenz Shampoo </p>
+                <p class="product-type"> Shampoo </p>
+                <p class="price"> $12.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Infused with premium White Truffle Extract, a luxurious ingredient derived from one of nature’s most valuable mushrooms. Powered by advanced hair care technology, it helps nourish the scalp, strengthen hair, reduce hair fall, repair split ends, and leave hair softer, shinier, fuller, and healthier-looking.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Kenz_conditioner" class="product-card"> 
+                <img src="assets/hair/Kenz Shampoo.avif" alt="Kenz" height="170" width="170">
+                <p class="product-name"> Kenz Conditioner </p>
+                <p class="product-type"> Conditioner </p>
+                <p class="price"> $12.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Infused with premium White Truffle Extract, a luxurious ingredient that deeply nourishes and revitalizes hair. It helps soften and smooth rough strands, reduce frizz, repair split ends, and restore moisture to dry, damaged hair—delivering visibly healthier, shinier, and more manageable hair from the very first use.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+        </div>
+        <h2 id="body"> Body </h2>
+        <div class="product-content">
+            <div id="Aita" class="product-card"> 
+                <img src="assets/body/Aita Cambodia - Whitening Body Lotion 220ml.webp" alt="Aita" height="170" width="170">
+                <p class="product-name"> Aita - Whitening Body Lotion 220ml </p>
+                <p class="product-type"> Lotion </p>
+                <p class="price"> $7.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>The Aita Whitening Body Lotion (220ml) is designed primarily to brighten skin tone, provide deep hydration, and protect the skin from environmental damage. It is often paired with the Aita UV Bright Body Serum for a complete day-and-night skincare routine. </p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Apsor_1" class="product-card">
+
+                <img src="assets/body/Apsor - Cabbage Body Wash.webp" alt="Apsor" height="170" width="170">
+                <p class="product-name"> Apsor - Cabbage Body Wash </p>
+                <p class="product-type"> Body Wash </p>
+                <p class="price"> $4.50 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>APSOR Cabbage Body Wash 800ml is a gentle, non-abrasive cleanser designed for everyday body care. Enriched with Cabbage Extract and Vitamin E, it helps cleanse away dirt, sweat, and daily impurities while providing nourishing and moisturizing care. Its refreshing formula leaves the skin feeling clean, soft, smooth, and comfortably hydrated after every shower.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Apsor_2" class="product-card"> 
+                <img src="assets/body/Apsor - Mangosteen Body Wash.webp" alt="Apsor" height="170" width="170">
+                <p class="product-name"> Apsor - Mangosteen Body Wash </p>
+                <p class="product-type"> Body Wash </p>
+                <p class="price"> $4.50 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>APSOR Mangosteen Milk Body Wash 800ml is a gentle daily cleanser formulated with Mangosteen extract and moisturizing ingredients to cleanse the skin without harsh abrasion. Its soft, nourishing formula helps wash away sweat, dirt, and impurities while maintaining the skin’s moisture, leaving it feeling clean, soft, smooth, and refreshed after every shower.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Apsor_3" class="product-card"> 
+                <img src="assets/body/Apsor - Pumpkin Body Wash.webp" alt="Apsor" height="170" width="170">
+                <p class="product-name"> Apsor - Pumpkin Body Wash </p>
+                <p class="product-type"> Body Wash </p>
+                <p class="price"> $4.50 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>APSOR Pumpkin Body Wash 800ml is a gentle, non-abrasive body cleanser designed for everyday shower care. Enriched with Pumpkin Extract, Vitamin E, and Glycerin, it helps cleanse away dirt, sweat, and daily impurities while providing nourishing and moisturizing care. The creamy, refreshing cleansing experience leaves the skin feeling clean, soft, smooth, and comfortably hydrated after every shower.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Be" class="product-card"> 
+                <img src="assets/body/Be scrub 3in1.jpg" alt="Be" height="170" width="170">
+                <p class="product-name"> Be - Scrub 3in1 </p>
+                <p class="product-type"> Body scrub </p>
+                <p class="price"> $15.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>The ultimate formula of body lotion recommended by dermatologists. We believe that active ingredients work as an extra together with natural extracts. Can be alot of benefit for your skin in the same time. Natural oil from flower and vegetable can help your skin heal from stretch mark problem , skin sensitive and also help for dryness skin.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Bodia_bodycream" class="product-card"> 
+                <img src="assets/body/Body_Cream_White_Turmeric_Ylang_Ylang.webp" alt="Bodia" height="170" width="170">
+                <p class="product-name"> Body Cream White Turmeric Ylang Ylang </p>
+                <p class="product-type"> Body Cream </p>
+                <p class="price"> $16.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Bodia’s creams have been designed for daily skincare needs and adapted to convenient formats. Whether your skin type requires a lavish moisturizing or a rapid rejuvenation. </p>
+                    </details> 
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Bodia_bodysoap1" class="product-card"> 
+                <img src="assets/body/Body_Soap_Coconut_Charcoal.webp" alt="Bodia" height="170" width="170">
+                <p class="product-name"> Body Soap Coconut Charcoal </p>
+                <p class="product-type"> Body Soap </p>
+                <p class="price"> $3.15 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Adapted for the body skin and clear back acne. Made with coconut oil and coconut charcoal powder, this cleansing soap gently exfoliates while purifying the surface of the skin. It is perfect for acne-prone skin, reducing excess sebum.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Bodia_bodyscrub" class="product-card"> 
+                <img src="assets/body/Charcoal_Pollution_Detox_Body_Scrub_-_150ml.webp" alt="Bodia" height="170" width="170">
+                <p class="product-name"> Charcoal Pollution Detox Body Scrub </p>
+                <p class="product-type"> Scrub </p>
+                <p class="price"> $8.40 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Adapted for the body skin, this body butter exfoliates the skin and turns into a nourishing milk that leaves the skin luxuriously hydrated and clean from impurities.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Bodia_bodysoap2" class="product-card"> 
+                <img src="assets/body/Saponem_Soap_Jasmine_Rice_Aloe_Vera_1.webp" alt="Bodia" height="170" width="170">
+                <p class="product-name"> Saponem Soap Jasmine Rice Aloe Vera </p>
+                <p class="product-type"> Body Soap </p>
+                <p class="price"> $3.50 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>This soap is naturally enriched with glycerine to moisturize and preserve the skin.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+            <div id="Cender" class="product-card"> 
+                <img src="assets/body/Cender body lotion.jpg" alt="Cender" height="170" width="170">
+                <p class="product-name"> Cender bell lotion </p>
+                <p class="product-type"> Lotion </p>
+                <p class="price"> $35.00 </p>
+                <div class="product-container">
+                    <details class="dropdown">
+                        <summary>Description</summary>
+                        <p>Experts on whitening skin, Specialize on reducing dark spot, treat sensitive skin and damage skin, help with red spot and back acne problem, prevent and reduce stretch mark, moisture and hydrating skin.</p>
+                    </details>
+                    <i class="fa-solid fa-cart-shopping add-cart"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Jol_Tinh. Made in Cambodia.</p>
+        <p><a href="product.html">Shop</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+    </footer>
+</body> 
+</html>
